@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RGIT Hostel Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="login">
+  <div class="card">
+    <h1>Rajiv Gandhi Institute of Technology</h1>
+    <p class="mu">Hostel Management System<br>Cholanagar, R.T. Nagar Post, Bengaluru 560032</p>
+    <label for="email">E-mail</label><input id="email" type="email" autocomplete="username">
+    <label for="password">Password</label><input id="password" type="password" autocomplete="current-password">
+    <div class="err" id="err" role="alert"></div>
+    <button id="go" style="width:100%;margin-top:8px">Sign in</button>
+    <p class="mu small">Demo warden: saquib@hostel.com / admin1234<br>Demo student: student1@hostel.com / student123</p>
+  </div>
+</section>
+<section id="app" class="hide">
+  <nav id="nav"></nav>
+  <main><div class="top"><h2 id="title"></h2><span class="tag" id="who"></span></div><div id="view"></div></main>
+</section>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
